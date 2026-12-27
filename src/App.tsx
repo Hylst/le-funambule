@@ -311,7 +311,7 @@ export default function App() {
       {/* ─── Attribution ─── */}
       <div className="pointer-events-none fixed bottom-2 left-0 z-10 w-full text-center">
         <span style={{ fontSize: "11px", color: "rgba(255,255,255,0.34)", fontFamily: "sans-serif" }}>
-          Le Funambule, par Hylst avec l'aide d'une IA
+          Le Funambule, par Hylst avec l'aide d'une IA · Graphismes générés par IA
         </span>
       </div>
     </div>
